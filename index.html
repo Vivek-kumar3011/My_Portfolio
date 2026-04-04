@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivek Kumar — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="noise"></div>
+<canvas id="stars-canvas"></canvas>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">VK.dev</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-tag">SDE &amp; ML Engineer</p>
+    <h1 class="hero-name">
+      Vivek<br>
+      <span class="line2">Kumar</span>
+    </h1>
+    <p class="hero-subtitle">
+      <span id="typed-text"></span><span class="type-cursor"></span>
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge">IIIT Kalyani</span>
+      <span class="badge">IIT Madras</span>
+      <span class="badge">2024–2028</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="photo-wrapper">
+      <div class="photo-ring ring1"></div>
+      <div class="photo-ring ring2"></div>
+      <div class="photo-glow"></div>
+      <img src="vivek-photo.jpg" alt="Vivek Kumar" class="hero-photo" />
+      <div class="photo-status">
+        <span class="status-dot"></span>
+        <span>Open to Internships</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>SCROLL TO EXPLORE</span>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="reveal">
+    <p class="sec-label" data-n="1">About</p>
+    <h2 class="sec-title">Building at the intersection<br>of <span>CS &amp; AI</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal reveal-delay-1">
+      <p>I'm a <strong>Computer Science &amp; Data Science undergraduate</strong> pursuing dual degrees at IIIT Kalyani and IIT Madras (2024–2028). I build production-grade software bridging intelligent systems with great user experiences.</p>
+      <p>From engineering <strong>ML pipelines with PyTorch and TensorFlow</strong> to architecting full-stack platforms with React and FastAPI, I focus on scalable, maintainable systems that solve real problems.</p>
+      <p>When I'm not coding, I'm competing — ranked in the <strong>top 5% at Flipkart Grid 7.0</strong>, Top 1.2% at SIH nationally, and a Google BigCode top 10% achiever.</p>
+      <div class="about-links">
+        <a href="mailto:vivek8414051@gmail.com" class="inline-link">✉ vivek8414051@gmail.com</a>
+        <a href="tel:+919472601526" class="inline-link">📞 +91 9472601526</a>
+        <a href="https://linkedin.com/in/vivek-kumar3011" target="_blank" class="inline-link">🔗 LinkedIn</a>
+        <a href="https://github.com/Vivek-kumar3011" target="_blank" class="inline-link">💻 GitHub</a>
+      </div>
+    </div>
+    <div class="about-stats reveal reveal-delay-2">
+      <div class="stat-card">
+        <span class="stat-num" data-count="225">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">LeetCode Problems</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="6000">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">LinkedIn Followers</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="4">0</span><span class="stat-plus">×</span>
+        <span class="stat-label">Hackathon Finalist</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">Top 2%</span>
+        <span class="stat-label">LinkedIn Creator</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="reveal">
+    <p class="sec-label" data-n="2">Skills</p>
+    <h2 class="sec-title">Tech <span>Stack</span></h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-cat reveal reveal-delay-1">
+      <div class="skill-cat-icon">⟨/⟩</div>
+      <p class="skill-cat-title">Languages</p>
+      <div class="skill-tags">
+        <span class="skill-tag">C</span><span class="skill-tag">C++</span>
+        <span class="skill-tag">Python</span><span class="skill-tag">Java</span>
+        <span class="skill-tag">JavaScript</span><span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal reveal-delay-2">
+      <div class="skill-cat-icon">⚙</div>
+      <p class="skill-cat-title">Frameworks &amp; Tools</p>
+      <div class="skill-tags">
+        <span class="skill-tag">FastAPI</span><span class="skill-tag">React</span>
+        <span class="skill-tag">Firebase</span><span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span><span class="skill-tag">Linux</span>
+        <span class="skill-tag">Vite</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal reveal-delay-3">
+      <div class="skill-cat-icon">🧠</div>
+      <p class="skill-cat-title">Core CS</p>
+      <div class="skill-tags">
+        <span class="skill-tag">DSA</span><span class="skill-tag">OOP</span>
+        <span class="skill-tag">DBMS</span><span class="skill-tag">SQL</span>
+        <span class="skill-tag">OS</span><span class="skill-tag">API Design</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal reveal-delay-4">
+      <div class="skill-cat-icon">◈</div>
+      <p class="skill-cat-title">ML &amp; Deep Learning</p>
+      <div class="skill-tags">
+        <span class="skill-tag">PyTorch</span><span class="skill-tag">TensorFlow</span>
+        <span class="skill-tag">Keras</span><span class="skill-tag">scikit-learn</span>
+        <span class="skill-tag">Pandas</span><span class="skill-tag">NumPy</span>
+        <span class="skill-tag">Matplotlib</span><span class="skill-tag">Seaborn</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="reveal">
+    <p class="sec-label" data-n="3">Projects</p>
+    <h2 class="sec-title">Selected <span>Work</span></h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- CPU Scheduling Simulator — FEATURED -->
+    <div class="project-card featured reveal">
+      <div class="project-info">
+        <div class="project-header">
+          <p class="project-number">01 — FEATURED</p>
+          <div class="project-status live">LIVE</div>
+        </div>
+        <h3 class="project-title">CPU Scheduling Simulator</h3>
+        <p class="project-desc">Interactive OS learning tool implementing 6 scheduling algorithms with animated Gantt charts, real-time CPU visualization, step-by-step simulation controls, and side-by-side algorithm comparison. Built with pure vanilla HTML/CSS/JS — zero dependencies.</p>
+        <div class="project-highlight-list">
+          <span>🎯 6 Algorithms (FCFS, SJF, SRTF, RR, Priority)</span>
+          <span>📊 Animated Gantt Charts + Queue Diagrams</span>
+          <span>⚖️ Algorithm Comparison with ⭐ Best Highlight</span>
+          <span>⌨️ Keyboard Shortcuts &amp; Speed Control</span>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">HTML</span><span class="project-tag">CSS</span>
+          <span class="project-tag">JavaScript</span><span class="project-tag">OS Concepts</span>
+          <span class="project-tag">Netlify</span>
+        </div>
+        <div class="project-links">
+          <a href="https://cpu-scheduling-simulator0.netlify.app/" class="project-link demo" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live Demo
+          </a>
+          <a href="https://github.com/Vivek-kumar3011/CPU-Scheduling-simulator" class="project-link" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="project-visual">
+        <div class="gantt-visual">
+          <p class="gantt-label">// Live Gantt Simulation</p>
+          <div class="gantt-rows" id="gantt-anim"></div>
+          <div class="gantt-metrics">
+            <div class="gm-item"><span class="gm-val" id="gm-cpu">87%</span><span class="gm-key">CPU Util</span></div>
+            <div class="gm-item"><span class="gm-val" id="gm-tat">14ms</span><span class="gm-key">Avg TAT</span></div>
+            <div class="gm-item"><span class="gm-val" id="gm-wt">6ms</span><span class="gm-key">Avg WT</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comment Category Prediction -->
+    <div class="project-card reveal reveal-delay-1">
+      <div class="project-header">
+        <p class="project-number">02 — NLP / ML</p>
+        <div class="project-status ml">KAGGLE</div>
+      </div>
+      <h3 class="project-title">Comment Category Prediction</h3>
+      <p class="project-desc">NLP classification pipeline on a 200K-sample text dataset (15 features) achieving <strong>95% validation accuracy</strong>. Benchmarked 6 models — Naive Bayes, Logistic Regression, MLP, XGBoost, LightGBM, Random Forest — LightGBM selected as optimal classifier.</p>
+      <div class="nlp-visual" id="nlp-visual">
+        <div class="nlp-bar-wrap">
+          <div class="nlp-bar-row"><span class="nlp-name">LightGBM</span><div class="nlp-bar-bg"><div class="nlp-bar" style="width:95%;background:var(--cyan)" data-w="95"></div></div><span class="nlp-pct">95%</span></div>
+          <div class="nlp-bar-row"><span class="nlp-name">XGBoost</span><div class="nlp-bar-bg"><div class="nlp-bar" style="width:91%;background:var(--amber)" data-w="91"></div></div><span class="nlp-pct">91%</span></div>
+          <div class="nlp-bar-row"><span class="nlp-name">MLP</span><div class="nlp-bar-bg"><div class="nlp-bar" style="width:88%;background:var(--pink)" data-w="88"></div></div><span class="nlp-pct">88%</span></div>
+          <div class="nlp-bar-row"><span class="nlp-name">Log. Reg.</span><div class="nlp-bar-bg"><div class="nlp-bar" style="width:83%;background:#6c8cff" data-w="83"></div></div><span class="nlp-pct">83%</span></div>
+          <div class="nlp-bar-row"><span class="nlp-name">Naive Bayes</span><div class="nlp-bar-bg"><div class="nlp-bar" style="width:74%;background:#a78bfa" data-w="74"></div></div><span class="nlp-pct">74%</span></div>
+        </div>
+        <p class="nlp-caption">// Model Accuracy Comparison</p>
+      </div>
+      <div class="project-tags">
+        <span class="project-tag">Python</span><span class="project-tag">LightGBM</span>
+        <span class="project-tag">XGBoost</span><span class="project-tag">scikit-learn</span>
+        <span class="project-tag">NLP</span><span class="project-tag">Kaggle</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Vivek-kumar3011" class="project-link" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- Smart Parking V2 -->
+    <div class="project-card reveal reveal-delay-2">
+      <div class="project-header">
+        <p class="project-number">03 — JAVA OOP</p>
+        <div class="project-status java">JAVA</div>
+      </div>
+      <h3 class="project-title">Smart Parking System V2</h3>
+      <p class="project-desc">Full-featured parking management in Java with Swing GUI. QR code generation (ZXing), built-in HTTP checkout server, WhatsApp notifications via Twilio, and self-checkout flow. Demonstrates inheritance, encapsulation, and custom exceptions.</p>
+      <div class="parking-visual">
+        <p class="gantt-label">// Live Slot Status Board</p>
+        <div class="parking-grid-vis" id="parking-anim"></div>
+      </div>
+      <div class="project-tags">
+        <span class="project-tag">Java</span><span class="project-tag">Swing</span>
+        <span class="project-tag">ZXing QR</span><span class="project-tag">Twilio API</span>
+        <span class="project-tag">HTTP Server</span><span class="project-tag">OOP</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Vivek-kumar3011/Smart-Parking-Managment" class="project-link" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- Chest X-Ray -->
+    <div class="project-card reveal reveal-delay-3">
+      <div class="project-header">
+        <p class="project-number">04 — DEEP LEARNING</p>
+        <div class="project-status ml">KAGGLE</div>
+      </div>
+      <h3 class="project-title">Chest X-Ray Multi-Disease Classifier</h3>
+      <p class="project-desc">20-class pathology detection on NIH ChestX-ray14 (51K images). Systematic ablation across ResNet-50, DenseNet-121, and Swin Transformer. End-to-end PyTorch pipeline with mixed-precision training, cosine LR scheduling, and class-weighted loss.</p>
+      <div class="project-tags">
+        <span class="project-tag">PyTorch</span><span class="project-tag">Swin Transformer</span>
+        <span class="project-tag">Transfer Learning</span><span class="project-tag">Mixed Precision</span>
+        <span class="project-tag">Kaggle</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Vivek-kumar3011" class="project-link" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- Campus Saarthi -->
+    <div class="project-card reveal reveal-delay-4">
+      <div class="project-header">
+        <p class="project-number">05 — FULL-STACK</p>
+        <div class="project-status live">LIVE</div>
+      </div>
+      <h3 class="project-title">Campus Saarthi</h3>
+      <p class="project-desc">Production-grade institutional utility platform for IIIT Kalyani. React + Firebase with Google OAuth restricted to @iiitkalyani.ac.in. 10+ modules serving 50+ users, 100% on-premise data residency. Vite build with tree-shaking &amp; code splitting.</p>
+      <div class="project-tags">
+        <span class="project-tag">React</span><span class="project-tag">Firebase</span>
+        <span class="project-tag">Google OAuth</span><span class="project-tag">Vite</span>
+        <span class="project-tag">Full-Stack</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Vivek-kumar3011" class="project-link" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience">
+  <div class="reveal">
+    <p class="sec-label" data-n="4">Experience</p>
+    <h2 class="sec-title">Education &amp; <span>Journey</span></h2>
+  </div>
+  <div class="exp-list">
+    <div class="exp-item reveal">
+      <div class="exp-date">2024 – 2028</div>
+      <div class="exp-content">
+        <p class="exp-role">B.Tech — Computer Science &amp; Engineering</p>
+        <p class="exp-company">IIIT Kalyani</p>
+        <p class="exp-desc">Core coursework in OS, DBMS, DSA, OOP and systems design. Built multiple production-grade projects and participated in national hackathons including SIH (Top 1.2% nationally).</p>
+      </div>
+    </div>
+    <div class="exp-item reveal reveal-delay-1">
+      <div class="exp-date">2024 – 2028</div>
+      <div class="exp-content">
+        <p class="exp-role">BS — Data Science and Applications</p>
+        <p class="exp-company">IIT Madras</p>
+        <p class="exp-desc">Deep focus on ML theory, statistical modeling, and data science pipelines. Applied learning to Kaggle competitions and research-style ablation studies in deep learning.</p>
+      </div>
+    </div>
+    <div class="exp-item reveal reveal-delay-2">
+      <div class="exp-date">2024</div>
+      <div class="exp-content">
+        <p class="exp-role">Open Source Contributor</p>
+        <p class="exp-company">OSCI &amp; GSSoC</p>
+        <p class="exp-desc">UI improvements, accessibility enhancements, and component refactoring to production open-source repos using JavaScript, React, HTML, and CSS via reviewed and merged PRs.</p>
+      </div>
+    </div>
+    <div class="exp-item reveal reveal-delay-3">
+      <div class="exp-date">2024</div>
+      <div class="exp-content">
+        <p class="exp-role">Campus Ambassador</p>
+        <p class="exp-company">EDC, IIT Delhi — Unstop</p>
+        <p class="exp-desc">Spearheaded campus outreach and digital promotion, driving increased student participation in national-level entrepreneurship programs and hiring competitions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ACHIEVEMENTS ── -->
+<section id="achievements">
+  <div class="reveal">
+    <p class="sec-label" data-n="5">Recognition</p>
+    <h2 class="sec-title">Achievements &amp; <span>Awards</span></h2>
+  </div>
+  <div class="ach-grid">
+    <div class="ach-card reveal"><div class="ach-icon">🏆</div><div class="ach-text"><p class="ach-title">Flipkart Grid 7.0</p><p class="ach-sub">Top 5% among 1.6 lakh participants — Software Development track</p></div></div>
+    <div class="ach-card reveal reveal-delay-1"><div class="ach-icon">🥇</div><div class="ach-text"><p class="ach-title">SIH — Top 1.2%</p><p class="ach-sub">Smart India Hackathon — Top 6 nationally across all tracks</p></div></div>
+    <div class="ach-card reveal reveal-delay-2"><div class="ach-icon">🔬</div><div class="ach-text"><p class="ach-title">Google BigCode</p><p class="ach-sub">Top 10% nationwide in the BigCode evaluation challenge</p></div></div>
+    <div class="ach-card reveal reveal-delay-3"><div class="ach-icon">💻</div><div class="ach-text"><p class="ach-title">LeetCode 225+</p><p class="ach-sub">225+ on LeetCode · 300+ across LeetCode, GFG &amp; Codeforces</p></div></div>
+    <div class="ach-card reveal reveal-delay-4"><div class="ach-icon">📱</div><div class="ach-text"><p class="ach-title">LinkedIn Top 2%</p><p class="ach-sub">6,000+ followers · 200,000+ impressions as a tech creator</p></div></div>
+    <div class="ach-card reveal"><div class="ach-icon">🎖️</div><div class="ach-text"><p class="ach-title">UPSC NDA</p><p class="ach-sub">Shortlisted 3× for Technical SSB · Startup Clinic IIT Delhi Finalist</p></div></div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="contact-inner reveal">
+    <p class="sec-label" data-n="6">Contact</p>
+    <h2 class="sec-title" style="margin-bottom:16px">Let's Build<br><span>Something Great</span></h2>
+    <p class="contact-sub">Open to SDE / ML Internship opportunities. Whether it's a collaboration, an internship, or just a conversation about tech — my inbox is open.</p>
+    <a href="mailto:vivek8414051@gmail.com" class="btn btn-primary contact-cta">vivek8414051@gmail.com</a>
+    <div class="contact-links">
+      <a href="https://linkedin.com/in/vivek-kumar3011" class="contact-link" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/Vivek-kumar3011" class="contact-link" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.551 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        GitHub
+      </a>
+      <a href="https://leetcode.com/u/vivek8414051" class="contact-link" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+        LeetCode
+      </a>
+      <a href="tel:+919472601526" class="contact-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6 19.79 19.79 0 0 1 1.58 5a2 2 0 0 1 1.99-2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +91 9472601526
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed &amp; built by <span class="footer-name">Vivek Kumar</span> · IIIT Kalyani &amp; IIT Madras · 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
